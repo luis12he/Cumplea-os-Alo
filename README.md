@@ -27,3 +27,5 @@ El proyecto ya está configurado para ese nombre de repositorio. Si cambias el n
 - `public/audio/cancion-especial.mp3`: canción que compartiste.
 
 La reproducción de música en móviles normalmente requiere que la persona pulse el botón de reproducir.
+
+Regalo especial para Alondra ❤️
