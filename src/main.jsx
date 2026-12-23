@@ -160,7 +160,9 @@ function App() {
             <span className="section-kicker">UNA CANCIÓN, UN RECUERDO</span>
             <h2>Dónde está <em>el corazón</em></h2>
             <p className="artist-name">Efecto Elegante</p>
-            <p className="music-note">Quise dejar aquí esa canción que compartimos, para que también forme parte de este pequeño detalle.</p>
+            <p className="music-note"><p className="music-note">
+  Esta canción siempre me recordará algunos momentos bonitos que compartimos. Espero que te guste, pequitas. ♡
+</p></p>
             <button className="big-play" onClick={toggleMusic}>{playing ? <Pause fill="currentColor"/> : <Play fill="currentColor"/>}{playing ? 'Pausar canción' : 'Reproducir canción'}</button>
             <p className="music-status">{playing ? 'Reproduciendo nuestra canción ♡' : 'Presiona para escuchar ♡'}</p>
           </div>
